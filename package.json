@@ -1,0 +1,13 @@
+{
+  "name": "cc-ports",
+  "version": "1.0.0",
+  "private": true,
+  "description": "hello world public + 2 ports accessibles uniquement via le VPN (Network Group Clever Cloud)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

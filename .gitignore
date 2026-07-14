@@ -1,6 +1,14 @@
 node_modules/
 .env
 
-# Clés et config WireGuard générées localement — ne jamais committer
+# WireGuard keys and config generated locally — never commit
 *.conf
 wg-*.key
+
+# Clever Cloud app link (environment-specific)
+.clever.json
+
+# Documents not published in this repo
+NETWORK-GROUPS.md
+TUTORIAL.md
+CLAUDE.md

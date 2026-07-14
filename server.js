@@ -2,13 +2,13 @@
 
 const http = require('http');
 
-// Chaque port sert une réponse texte fixe, quel que soit le path ou la méthode.
-// - Le port public (8080) est exposé par le reverse proxy Clever Cloud.
-// - 9457 et 4598 ne sont joignables qu'à travers le Network Group (VPN WireGuard).
+// Each port serves a fixed text response, regardless of the path or method.
+// - The public port (8080) is exposed by the Clever Cloud reverse proxy.
+// - 9457 and 4598 are only reachable through the Network Group (WireGuard VPN).
 const LISTENERS = [
   { port: Number(process.env.PORT) || 8080, body: 'hello world' },
-  { port: 9457, body: 't es sur un vpn' },
-  { port: 4598, body: 't es encore sur un vpn mon pote !' },
+  { port: 9457, body: 'you are on a VPN' },
+  { port: 4598, body: 'you are still on a VPN, buddy!' },
 ];
 
 for (const { port, body } of LISTENERS) {
